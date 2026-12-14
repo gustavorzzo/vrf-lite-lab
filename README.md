@@ -4,13 +4,13 @@ A hands-on lab project demonstrating **VRF Lite (Virtual Routing and Forwarding)
 
 ---
 
-## 📋 Overview
+##  Overview
 
 This project simulates a service provider environment where multiple customers share the same physical infrastructure while maintaining complete **routing table isolation**. Each customer operates in its own VRF, allowing overlapping IP address spaces without conflict.
 
 ---
 
-## 🗺️ Topology
+##  Topology
 
 ![VRF Lite Topology](topology/diagram.png)
 
@@ -48,7 +48,7 @@ This project simulates a service provider environment where multiple customers s
 
 ---
 
-## 🔧 Concepts Applied
+##  Concepts Applied
 
 - **VRF Lite** — per-customer isolated routing tables on a shared L3 infrastructure
 - **Overlapping subnets** — same IP ranges reused across isolated VRFs (Customer1/2 and Customer3/4)
@@ -59,7 +59,7 @@ This project simulates a service provider environment where multiple customers s
 
 ---
 
-## 🚀 How to Reproduce
+##  How to Reproduce
 
 1. Open GNS3 and import the project file from the `gns3/` folder
 2. Start all devices
@@ -76,7 +76,7 @@ ping vrf <vrf-name> <destination-ip>
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 vrf-lite-lab/
@@ -98,7 +98,7 @@ vrf-lite-lab/
 
 ---
 
-## 👤 Author
+##  Author
 
 **Gustavo Rizzo de Freitas**
 - GitHub: [@gustavorzzo](https://github.com/gustavorzzo)
@@ -106,6 +106,6 @@ vrf-lite-lab/
 
 ---
 
-## 📌 About
+##  About
 
 This project was built as a personal study lab to deepen understanding of VRF Lite, OSPF design, and service provider network architecture.
